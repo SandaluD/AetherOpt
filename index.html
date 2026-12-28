@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AetherOpt — PC &amp; Gaming Optimizer for Windows</title>
+  <meta name="description" content="AetherOpt for Windows 10 & 11. Lightweight native PC optimizer with Normal, Gaming & Beta modes, plus Pin-to-Screen FPS/Latency HUD. $2 Lifetime." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M13.5 2L5 13.5H11.5L10.5 22L19 10.5H12.5L13.5 2Z" fill="#38BDF8"/>
+          </svg>
+        </span>
+        <span class="brand-name">AetherOpt</span>
+        <span class="ver-badge">v1.0.0</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#preview">Editions</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-center anim-up">
+        <div class="hero-pills">
+          <span class="pill live"><i class="dot"></i>Windows 10 &amp; 11 (x64) · Native .NET 8</span>
+          <span class="pill stock">9 Logins Remain · $2 Lifetime</span>
+        </div>
+
+        <h1>
+          Optimize every component.<br />
+          <span class="accent-grad">Built for speed &amp; gaming.</span>
+        </h1>
+
+        <p class="hero-desc">
+          AetherOpt is a lightweight native Windows optimizer for CPU, GPU, RAM, storage, and network — featuring Normal, Gaming, and Beta modes plus a Pin-to-Screen FPS &amp; Latency overlay.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://github.com/SandaluD/AetherOpt/releases/download/v1.0.0/AetherOptSetup.exe" class="btn-setup" id="btnSetupDownload">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Download AetherOpt Setup</span>
+            <span class="btn-meta">v1.0.0 · 136.9 MB</span>
+          </a>
+
+          <a href="#pricing" class="btn-ghost">Unlock Premium — $2 Lifetime</a>
+        </div>
+
+        <div class="hero-steps">
+          <span><b>1.</b> Run <code>AetherOptSetup.exe</code></span>
+          <span><b>2.</b> Launch from Desktop</span>
+          <span><b>3.</b> Sign in or use Free Normal Mode</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separate Free & Premium Images Only -->
+    <section class="preview-section" id="preview">
+      <div class="container">
+        <div class="sec-head center scroll-reveal">
+          <span class="sec-eyebrow">FREE VS PREMIUM</span>
+          <h2>Two Editions, Zero Bloat</h2>
+          <p>Click any screenshot to inspect full-size.</p>
+        </div>
+
+        <div class="shots-grid">
+          <figure class="shot-card scroll-reveal">
+            <div class="shot-head">
+              <span class="mk-badge cyan">FREE EDITION</span>
+              <span class="shot-note">Normal Optimize Included</span>
+            </div>
+            <img src="assets/aetheropt-free.png" alt="AetherOpt Free Edition Dashboard" class="shot-img zoomable" loading="eager" />
+          </figure>
+
+          <figure class="shot-card featured scroll-reveal" style="--d: 90ms;">
+            <div class="shot-head">
+              <span class="mk-badge green">PREMIUM EDITION</span>
+              <span class="shot-note">Gaming, Beta &amp; Overlay Unlocked</span>
+            </div>
+            <img src="assets/aetheropt-premium.png" alt="AetherOpt Premium Edition Dashboard" class="shot-img zoomable" loading="eager" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing & Remaining Logins -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="sec-head scroll-reveal">
+          <span class="sec-eyebrow">SIMPLE PRICING</span>
+          <h2>Lifetime access for $2</h2>
+          <p>Limited first-wave licenses — only <strong>9 logins remain</strong>.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card scroll-reveal">
+            <div class="pc-top">
+              <span class="mk-badge cyan">FREE TIER</span>
+              <span class="pc-note">No key required</span>
+            </div>
+            <div class="pc-price">$0 <span>/ forever</span></div>
+            <p class="pc-sub">Includes Normal Optimize and live system telemetry.</p>
+            <ul>
+              <li>Normal Optimize (9 safe surface tweaks)</li>
+              <li>Live CPU, GPU, RAM &amp; Network monitor</li>
+              <li>RAM working-set booster &amp; process trim</li>
+              <li>Auto-backup snapshots &amp; Restore points</li>
+            </ul>
+          </article>
+
+          <article class="price-card featured scroll-reveal" style="--d: 90ms;">
+            <div class="pc-top">
+              <span class="mk-badge green">PREMIUM LIFETIME</span>
+              <span class="remain-badge">9 logins remain</span>
+            </div>
+            <div class="pc-price">$2 <span>/ lifetime</span></div>
+            <p class="pc-sub">One-time payment. Personal 6-digit code bound 1:1 to your PC Hardware ID.</p>
+            <ul>
+              <li>Everything in Free + <strong>Gaming Optimize</strong> (19 tweaks)</li>
+              <li><strong>Beta Optimization</strong> (29 unrestricted tweaks + Reset)</li>
+              <li><strong>FPS, Latency &amp; Pin-to-Screen Overlay HUD</strong></li>
+              <li><strong>Gaming Hub</strong> (Auto Steam/Epic/Riot booster)</li>
+              <li><strong>Deep Cleaner, Startup &amp; Services Manager</strong></li>
+            </ul>
+            <div class="buy-actions">
+              <a href="https://t.me/FerirXs" target="_blank" rel="noopener noreferrer" class="btn-setup full">Get Key on Telegram (@FerirXs)</a>
+              <a href="https://discord.com/users/1002408861711487016" target="_blank" rel="noopener noreferrer" class="btn-ghost full">Message on Discord</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Verification (No download button at bottom) -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-card scroll-reveal">
+            <span class="sec-eyebrow">CONTACT &amp; SUPPORT</span>
+            <h3>Purchase a key or get support</h3>
+            <p>Reach out directly to claim one of the <strong>9 remaining lifetime logins</strong> ($2 one-time) or ask any setup question.</p>
+            <div class="contact-links">
+              <a href="https://t.me/FerirXs" target="_blank" rel="noopener noreferrer" class="c-link">
+                <span class="c-tag">Telegram</span>
+                <strong>@FerirXs</strong>
+                <span>t.me/FerirXs &rarr;</span>
+              </a>
+              <a href="https://discord.com/users/1002408861711487016" target="_blank" rel="noopener noreferrer" class="c-link">
+                <span class="c-tag">Discord</span>
+                <strong>User ID: 1002408861711487016</strong>
+                <span>Open Profile &rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card scroll-reveal" style="--d: 90ms;">
+            <span class="sec-eyebrow">RELEASE VERIFICATION</span>
+            <h3>AetherOptSetup.exe</h3>
+            <p>Official standalone Windows installer (136.95 MB, self-contained .NET 8, includes uninstaller &amp; shortcuts).</p>
+            <div class="sha-box">
+              <span>SHA-256</span>
+              <code>D1A45E10CCAC8FAF42B89B0BA9C9333673C3A76F382779DB3EE739E5CA37F7F4</code>
+              <button type="button" id="btnCopySha" data-sha="D1A45E10CCAC8FAF42B89B0BA9C9333673C3A76F382779DB3EE739E5CA37F7F4">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>AetherOpt v1.0.0 · Windows 10 / 11 (x64)</span>
+      <span>$2 Lifetime · 9 Logins Remain · Automatic Backup Snapshots</span>
+    </div>
+  </footer>
+
+  <!-- Full-size Screenshot Lightbox -->
+  <div class="lightbox hidden" id="lightbox">
+    <img id="lightboxImg" src="" alt="Screenshot preview" />
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
