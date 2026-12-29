@@ -2,149 +2,238 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AetherOpt — PC &amp; Gaming Optimizer for Windows</title>
-  <meta name="description" content="AetherOpt for Windows 10 & 11. Lightweight native PC optimizer with Normal, Gaming & Beta modes, plus Pin-to-Screen FPS/Latency HUD. $2 Lifetime." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#060911" />
+  <title>AetherOpt 1.2v — Windows PC &amp; Gaming Optimizer</title>
+  <meta name="description" content="AetherOpt 1.2v for Windows 10 & 11 (x64). Native .NET 8 PC optimizer with Normal, Gaming & Beta modes plus Pin-to-Screen FPS & Latency HUD. $2 Lifetime." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Scroll Progress Line -->
+  <div class="scroll-line" id="scrollLine" aria-hidden="true"></div>
+
+  <!-- Lightweight GPU Ambient Layer -->
   <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-grid"></div>
     <div class="glow glow-1"></div>
     <div class="glow glow-2"></div>
   </div>
 
-  <!-- Navbar -->
+  <!-- Sticky Navigation -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="#" class="brand">
+      <a href="#" class="brand" aria-label="AetherOpt Home">
         <span class="brand-icon">
-          <svg viewBox="0 0 24 24" fill="none">
-            <path d="M13.5 2L5 13.5H11.5L10.5 22L19 10.5H12.5L13.5 2Z" fill="#38BDF8"/>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M13.5 2L5 13.5H11.5L10.5 22L19 10.5H12.5L13.5 2Z" fill="#38BDF8" />
           </svg>
         </span>
         <span class="brand-name">AetherOpt</span>
         <span class="ver-badge">1.2v</span>
       </a>
 
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#preview">Editions</a>
         <a href="#pricing">Pricing</a>
         <a href="#contact">Contact</a>
+        <a href="https://github.com/SandaluD/AetherOpt/releases/download/v1.2.0/AetherOptSetup.exe" class="nav-cta">
+          Download 1.2v
+        </a>
       </nav>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#preview" class="m-link">Free vs Premium Previews</a>
+        <a href="#pricing" class="m-link">Compare &amp; Pricing ($2 Lifetime)</a>
+        <a href="#contact" class="m-link">Contact &amp; Checksum</a>
+        <a href="https://github.com/SandaluD/AetherOpt/releases/download/v1.2.0/AetherOptSetup.exe" class="btn-primary full" id="btnMobileMenuSetup">
+          Download Setup (1.2v · 136.96 MB)
+        </a>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- 2-Column Interactive Split Hero (PC) / Clean Stack (Mobile) -->
     <section class="hero">
-      <div class="container hero-center anim-up">
-        <div class="hero-pills">
-          <span class="pill live"><i class="dot"></i>Windows 10 &amp; 11 (x64) · Native .NET 8</span>
-          <span class="pill stock">9 Logins Remain · $2 Lifetime</span>
+      <div class="container hero-grid">
+        <!-- Left: Core Pitch + Instant Actions -->
+        <div class="hero-copy anim-up">
+          <div class="hero-pills">
+            <span class="pill live"><i class="dot"></i>Windows 10 &amp; 11 (x64) · .NET 8</span>
+            <span class="pill stock">9 Logins Remain</span>
+          </div>
+
+          <h1>
+            One app to optimize<br />
+            <span class="accent-grad">every PC component.</span>
+          </h1>
+
+          <p class="hero-desc">
+            AetherOpt 1.2v boosts responsiveness across CPU, GPU, RAM, storage, and network — plus gives you a live Pin-to-Screen FPS &amp; Ping overlay HUD.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://github.com/SandaluD/AetherOpt/releases/download/v1.2.0/AetherOptSetup.exe" class="btn-primary hero-dl" id="btnSetupDownload">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Setup</span>
+              <span class="btn-meta">1.2v · 136.96 MB</span>
+            </a>
+
+            <a href="#pricing" class="btn-ghost">Get Lifetime Key — $2</a>
+          </div>
+
+          <div class="quick-steps">
+            <span><b>1.</b> Install <code>AetherOptSetup.exe</code></span>
+            <span><b>2.</b> Pick Free or Sign In</span>
+            <span><b>3.</b> Optimize in 1 Click</span>
+          </div>
         </div>
 
-        <h1>
-          Optimize every component.<br />
-          <span class="accent-grad">Built for speed &amp; gaming.</span>
-        </h1>
+        <!-- Right: Interactive Profile Simulator Card (Easy 1-Tap Exploration) -->
+        <div class="hero-widget anim-up" style="--d: 110ms;">
+          <div class="widget-top">
+            <span class="widget-eyebrow">INTERACTIVE PROFILE PREVIEW</span>
+            <span class="mk-badge cyan" id="simBadge">FREE · SAFE</span>
+          </div>
 
-        <p class="hero-desc">
-          AetherOpt is a lightweight native Windows optimizer for CPU, GPU, RAM, storage, and network — featuring Normal, Gaming, and Beta modes plus a Pin-to-Screen FPS &amp; Latency overlay.
-        </p>
+          <div class="sim-tabs" role="tablist" aria-label="Try optimization profiles">
+            <button type="button" class="sim-tab active" data-mode="normal" role="tab" aria-selected="true">Normal</button>
+            <button type="button" class="sim-tab" data-mode="gaming" role="tab" aria-selected="false">Gaming</button>
+            <button type="button" class="sim-tab" data-mode="beta" role="tab" aria-selected="false">Beta</button>
+          </div>
 
-        <div class="hero-actions">
-          <a href="https://github.com/SandaluD/AetherOpt/releases/download/v1.2.0/AetherOptSetup.exe" class="btn-setup" id="btnSetupDownload">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" y1="15" x2="12" y2="3"/>
-            </svg>
-            <span>Download AetherOpt Setup</span>
-            <span class="btn-meta">1.2v · 136.96 MB</span>
-          </a>
+          <div class="sim-header">
+            <div>
+              <h2 id="simTitle">Normal Optimize</h2>
+              <p id="simSubtitle">Safe surface speed &amp; instant RAM/junk cleanup</p>
+            </div>
+            <span class="sim-tweaks" id="simCount">9 tweaks</span>
+          </div>
 
-          <a href="#pricing" class="btn-ghost">Unlock Premium — $2 Lifetime</a>
-        </div>
+          <div class="sim-meters">
+            <div class="meter-row">
+              <span>Frame Pacing &amp; CPU</span>
+              <div class="meter-track"><div class="meter-fill" id="barCpu" style="width: 55%;"></div></div>
+            </div>
+            <div class="meter-row">
+              <span>Network &amp; Ping Stability</span>
+              <div class="meter-track"><div class="meter-fill green" id="barNet" style="width: 48%;"></div></div>
+            </div>
+            <div class="meter-row">
+              <span>System Depth</span>
+              <div class="meter-track"><div class="meter-fill rose" id="barDepth" style="width: 35%;"></div></div>
+            </div>
+          </div>
 
-        <div class="hero-steps">
-          <span><b>1.</b> Run <code>AetherOptSetup.exe</code></span>
-          <span><b>2.</b> Launch from Desktop</span>
-          <span><b>3.</b> Sign in or use Free Normal Mode</span>
+          <ul class="sim-list" id="simBullets">
+            <li>Purges temp files, shader cache &amp; browser bloat</li>
+            <li>Safe RAM working-set trim without closing apps</li>
+            <li>SSD ReTrim, DNS flush &amp; Windows Game Mode</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- Separate Free & Premium Images Only -->
-    <section class="preview-section" id="preview">
+    <!-- Separate Free & Premium Image Showcase (Easy Tabs on Mobile, Side-by-Side on PC) -->
+    <section class="section" id="preview">
       <div class="container">
-        <div class="sec-head center scroll-reveal">
-          <span class="sec-eyebrow">FREE VS PREMIUM</span>
-          <h2>Two Editions, Zero Bloat</h2>
-          <p>Click any screenshot to inspect full-size.</p>
+        <div class="sec-head-row scroll-reveal">
+          <div>
+            <span class="sec-eyebrow">FREE VS PREMIUM</span>
+            <h2>See Both Editions</h2>
+            <p>Tap any screenshot to zoom full-size and swipe/switch between them.</p>
+          </div>
+
+          <div class="edition-filter" id="editionFilter" role="tablist" aria-label="Filter screenshots">
+            <button type="button" class="ef-btn active" data-show="all">Both</button>
+            <button type="button" class="ef-btn" data-show="free">Free</button>
+            <button type="button" class="ef-btn" data-show="premium">Premium</button>
+          </div>
         </div>
 
-        <div class="shots-grid">
-          <figure class="shot-card scroll-reveal">
+        <div class="shots-grid" id="shotsGrid">
+          <figure class="shot-card scroll-reveal" data-edition="free">
             <div class="shot-head">
               <span class="mk-badge cyan">FREE EDITION</span>
-              <span class="shot-note">Normal Optimize Included</span>
+              <span class="shot-note">Normal Optimize · Tap to zoom &#8599;</span>
             </div>
-            <img src="assets/aetheropt-free.png" alt="AetherOpt Free Edition Dashboard" class="shot-img zoomable" loading="eager" />
+            <div class="shot-frame">
+              <img src="assets/aetheropt-free.png" alt="AetherOpt Free Edition Dashboard" class="shot-img zoomable" data-index="0" loading="eager" />
+            </div>
           </figure>
 
-          <figure class="shot-card featured scroll-reveal" style="--d: 90ms;">
+          <figure class="shot-card featured scroll-reveal" data-edition="premium" style="--d: 80ms;">
             <div class="shot-head">
               <span class="mk-badge green">PREMIUM EDITION</span>
-              <span class="shot-note">Gaming, Beta &amp; Overlay Unlocked</span>
+              <span class="shot-note">Gaming, Beta &amp; Overlay · Tap to zoom &#8599;</span>
             </div>
-            <img src="assets/aetheropt-premium.png" alt="AetherOpt Premium Edition Dashboard" class="shot-img zoomable" loading="eager" />
+            <div class="shot-frame">
+              <img src="assets/aetheropt-premium.png" alt="AetherOpt Premium Edition Dashboard" class="shot-img zoomable" data-index="1" loading="eager" />
+            </div>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- Pricing & Remaining Logins -->
+    <!-- Pricing Section -->
     <section class="section" id="pricing">
       <div class="container">
-        <div class="sec-head scroll-reveal">
-          <span class="sec-eyebrow">SIMPLE PRICING</span>
-          <h2>Lifetime access for $2</h2>
-          <p>Limited first-wave licenses — only <strong>9 logins remain</strong>.</p>
+        <div class="sec-head center scroll-reveal">
+          <span class="sec-eyebrow">PRICING</span>
+          <h2>Free Forever or $2 Lifetime</h2>
+          <p>Only <strong>9 first-wave logins remain</strong>. Bound 1:1 to your PC Hardware ID.</p>
         </div>
 
         <div class="pricing-grid">
           <article class="price-card scroll-reveal">
             <div class="pc-top">
               <span class="mk-badge cyan">FREE TIER</span>
-              <span class="pc-note">No key required</span>
+              <span class="pc-note">No key needed</span>
             </div>
             <div class="pc-price">$0 <span>/ forever</span></div>
-            <p class="pc-sub">Includes Normal Optimize and live system telemetry.</p>
+            <p class="pc-sub">Everyday surface cleanup and live PC monitoring.</p>
             <ul>
-              <li>Normal Optimize (9 safe surface tweaks)</li>
+              <li>Normal Optimize (9 safe tweaks)</li>
               <li>Live CPU, GPU, RAM &amp; Network monitor</li>
-              <li>RAM working-set booster &amp; process trim</li>
+              <li>Instant RAM working-set trim</li>
               <li>Auto-backup snapshots &amp; Restore points</li>
+              <li>UI &amp; Color Customization Studio</li>
             </ul>
           </article>
 
-          <article class="price-card featured scroll-reveal" style="--d: 90ms;">
+          <article class="price-card featured scroll-reveal" style="--d: 80ms;">
             <div class="pc-top">
               <span class="mk-badge green">PREMIUM LIFETIME</span>
               <span class="remain-badge">9 logins remain</span>
             </div>
             <div class="pc-price">$2 <span>/ lifetime</span></div>
-            <p class="pc-sub">One-time payment. Personal 6-digit code bound 1:1 to your PC Hardware ID.</p>
+            <p class="pc-sub">One-time payment. Unlocks every optimizer, booster, and HUD overlay.</p>
             <ul>
               <li>Everything in Free + <strong>Gaming Optimize</strong> (19 tweaks)</li>
               <li><strong>Beta Optimization</strong> (29 unrestricted tweaks + Reset)</li>
-              <li><strong>FPS, Latency &amp; Pin-to-Screen Overlay HUD</strong></li>
-              <li><strong>Gaming Hub</strong> (Auto Steam/Epic/Riot booster)</li>
+              <li><strong>Pin-to-Screen FPS, Latency, GPU &amp; CPU HUD</strong></li>
+              <li><strong>Gaming Hub</strong> (Auto Steam, Epic &amp; Riot booster)</li>
               <li><strong>Deep Cleaner, Startup &amp; Services Manager</strong></li>
             </ul>
             <div class="buy-actions">
-              <a href="https://t.me/FerirXs" target="_blank" rel="noopener noreferrer" class="btn-setup full">Get Key on Telegram (@FerirXs)</a>
-              <a href="https://discord.com/users/1002408861711487016" target="_blank" rel="noopener noreferrer" class="btn-ghost full">Message on Discord</a>
+              <a href="https://t.me/FerirXs" target="_blank" rel="noopener noreferrer" class="btn-primary full">
+                Get Key on Telegram (@FerirXs)
+              </a>
+              <a href="https://discord.com/users/1002408861711487016" target="_blank" rel="noopener noreferrer" class="btn-ghost full">
+                Message on Discord
+              </a>
             </div>
           </article>
         </div>
@@ -156,29 +245,33 @@
       <div class="container">
         <div class="contact-grid">
           <div class="contact-card scroll-reveal">
-            <span class="sec-eyebrow">CONTACT &amp; SUPPORT</span>
-            <h3>Purchase a key or get support</h3>
-            <p>Reach out directly to claim one of the <strong>9 remaining lifetime logins</strong> ($2 one-time) or ask any setup question.</p>
+            <span class="sec-eyebrow">DIRECT CONTACT</span>
+            <h3>Claim Your $2 Lifetime Key</h3>
+            <p>Message directly to claim one of the <strong>9 remaining logins</strong> or ask a setup question.</p>
             <div class="contact-links">
               <a href="https://t.me/FerirXs" target="_blank" rel="noopener noreferrer" class="c-link">
-                <span class="c-tag">Telegram</span>
-                <strong>@FerirXs</strong>
-                <span>t.me/FerirXs &rarr;</span>
+                <span class="c-left">
+                  <span class="c-tag">Telegram</span>
+                  <strong>@FerirXs</strong>
+                </span>
+                <span class="c-arrow">Open Chat &rarr;</span>
               </a>
               <a href="https://discord.com/users/1002408861711487016" target="_blank" rel="noopener noreferrer" class="c-link">
-                <span class="c-tag">Discord</span>
-                <strong>User ID: 1002408861711487016</strong>
-                <span>Open Profile &rarr;</span>
+                <span class="c-left">
+                  <span class="c-tag">Discord</span>
+                  <strong>1002408861711487016</strong>
+                </span>
+                <span class="c-arrow">Profile &rarr;</span>
               </a>
             </div>
           </div>
 
-          <div class="contact-card scroll-reveal" style="--d: 90ms;">
+          <div class="contact-card scroll-reveal" style="--d: 80ms;">
             <span class="sec-eyebrow">RELEASE VERIFICATION</span>
-            <h3>AetherOptSetup.exe</h3>
-            <p>Official standalone Windows installer (136.96 MB, 1.2v, self-contained .NET 8, includes uninstaller &amp; shortcuts).</p>
+            <h3>AetherOptSetup.exe · 1.2v</h3>
+            <p>Standalone Windows 10/11 installer (136.96 MB, self-contained .NET 8, includes uninstaller &amp; shortcuts).</p>
             <div class="sha-box">
-              <span>SHA-256</span>
+              <span class="sha-label">SHA-256</span>
               <code>6C5B292D07ED7BA164ADBA66B1FEEEF57441BC6042D6E28C03BFC48F36190CA5</code>
               <button type="button" id="btnCopySha" data-sha="6C5B292D07ED7BA164ADBA66B1FEEEF57441BC6042D6E28C03BFC48F36190CA5">Copy</button>
             </div>
@@ -191,12 +284,24 @@
   <footer class="footer">
     <div class="container footer-inner">
       <span>AetherOpt 1.2v · Windows 10 / 11 (x64)</span>
-      <span>$2 Lifetime · 9 Logins Remain · Automatic Backup Snapshots</span>
+      <span>$2 Lifetime · 9 Logins Remain · Auto Backup Protection</span>
     </div>
   </footer>
 
-  <!-- Full-size Screenshot Lightbox -->
-  <div class="lightbox hidden" id="lightbox">
+  <!-- Mobile Thumb Action Dock (Shown cleanly only on small screens after scrolling past Hero) -->
+  <div class="mobile-dock" id="mobileDock" aria-hidden="true">
+    <a href="https://github.com/SandaluD/AetherOpt/releases/download/v1.2.0/AetherOptSetup.exe" class="btn-primary dock-dl">Setup 1.2v</a>
+    <a href="#pricing" class="btn-ghost dock-buy">$2 Lifetime</a>
+  </div>
+
+  <!-- Enhanced Screenshot Lightbox with Prev / Next Switching -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
+    <div class="lb-bar" id="lbBar">
+      <button type="button" class="lb-nav" id="lbPrev" aria-label="Previous image">&larr;</button>
+      <span class="lb-caption" id="lbCaption">Free Edition</span>
+      <button type="button" class="lb-nav" id="lbNext" aria-label="Next image">&rarr;</button>
+      <button type="button" class="lb-close" id="lbClose" aria-label="Close preview">&times;</button>
+    </div>
     <img id="lightboxImg" src="" alt="Screenshot preview" />
   </div>
 
